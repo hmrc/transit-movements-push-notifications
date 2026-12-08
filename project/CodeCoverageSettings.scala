@@ -23,7 +23,7 @@ object CodeCoverageSettings {
     ScoverageKeys.coverageMinimumStmtTotal := 90,
     ScoverageKeys.coverageFailOnMinimum    := true,
     ScoverageKeys.coverageHighlighting     := true,
-    ScoverageKeys.coverageExcludedFiles := Seq(
+    ScoverageKeys.coverageExcludedFiles    := Seq(
       "<empty>",
       "Reverse.*",
       ".*repositories.*",
