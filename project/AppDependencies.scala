@@ -2,7 +2,7 @@ import sbt._
 
 object AppDependencies {
 
-  private val bootstrapPlayVersion = "10.9.0"
+  private val bootstrapPlayVersion = "10.10.0"
   private val catsVersion          = "2.13.0"
   private val mongoPlay            = "2.14.0"
   private val pekkoVersion         = "2.0.0"
